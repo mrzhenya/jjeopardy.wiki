@@ -6,24 +6,29 @@ Native games are stored in the XML file format and adhere to the following rules
   * Categories:
 
     * Category name should ideally be 1-2 words;
-    * Maximum number of categories - 7;
+    * Maximum number of categories - 10;
     * Minimum number of categories - 3;
 
   * Questions:
-        * Maximum number of questions in a category - 7;
-        * Minimum number of questions in a category - 3;
-        * Every category must have the same number of questions.
 
-    You can also provide up to 10 bonus questions, which are offered to players in random order
-    (every player is offered to answer 1 bonus question at the end of the game).
-    Example of a bonus question entry:
+    * Maximum number of questions in a category - 7;
+    * Minimum number of questions in a category - 3;
+    * Every category must have the same number of questions.
 
+You can also provide up to 10 bonus questions, which are offered to players in random order
+(every player is offered to answer 1 bonus question at the end of the game).
+    
+Example of a bonus question entry:
+
+<cod>
       <entry key="bonus.question.points">300</entry>
       <entry key="bonus.1.question">What?</entry>
       <entry key="bonus.1.answer">It</entry>
+</code>
 
-    You can also provide a list of players - minimum 2 players is required, maximum number is 6.
-    Example of players entry:
+You can also provide a list of players - minimum 2 players is required, maximum number is 6.
+
+Example of players entry:
 
       <entry key="player.1.name">One</entry>
       <entry key="player.2.name">Two</entry>
