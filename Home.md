@@ -1,7 +1,11 @@
 Welcome to the JJeopardy wiki!
 
-My apologies, but this page is under construction.
+JJeopardy is game of questions and answers. Players are offered to choose and answer 
+questions from a number of categories, and their successful answers are awarded with points.
+At the end of the game, the player with the most points - wins.
 
-Here is a glimpse of what the game looks like.
+<img width="1574" alt="Landing view" src="https://github.com/mrzhenya/jjeopardy/assets/9154225/dfbbfc56-ee3b-4a68-acd8-56c30778860a>
 
-<img width="1574" alt="main-game-field" src="https://github.com/mrzhenya/jjeopardy/assets/9154225/f2b3d0e5-73df-4405-89cc-3cc66414e2ac">
+
+***
+
