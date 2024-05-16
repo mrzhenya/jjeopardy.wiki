@@ -20,7 +20,7 @@ You can also provide up to 10 bonus questions, which are offered to players in r
     
 Example of a bonus question entry:
 
-<cod>
+<code>
       <entry key="bonus.question.points">300</entry>
       <entry key="bonus.1.question">What?</entry>
       <entry key="bonus.1.answer">It</entry>
