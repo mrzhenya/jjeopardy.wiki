@@ -2,14 +2,15 @@ Native games are stored in the XML file format and adhere to the following rules
 
 ## Rules:
 
-* A game name must be provided;
-  * Categories:
+A game name must be provided
+
+* Categories:
 
     * Category name should ideally be 1-2 words;
     * Maximum number of categories - 10;
     * Minimum number of categories - 3;
 
-  * Questions:
+* Questions:
 
     * Maximum number of questions in a category - 7;
     * Minimum number of questions in a category - 3;
@@ -44,3 +45,70 @@ The directory would look something like this:
       game-directory.jj
         game-file.xml
         image-file-name.jpg
+
+## Template file
+
+    <properties>
+        <entry key="game.name">JJeopardy game</entry>
+        <entry key="game.description">
+            Description of this JJeopardy game.
+        </entry>
+
+        <entry key="question.1.points">100</entry>
+        <entry key="question.2.points">200</entry>
+        <entry key="question.3.points">300</entry>
+        <entry key="question.4.points">400</entry>
+        <entry key="question.5.points">500</entry>
+
+        <entry key="category.1.name"></entry>
+        <entry key="category.1.question.1">List of items:
+            a. One
+            b. Two
+        </entry>
+        <entry key="category.1.answer.1"></entry>
+        <entry key="category.1.question.2">
+            Question
+        </entry>
+        <entry key="category.1.answer.2">
+            Answer
+        </entry>
+        <entry key="category.1.question.3"></entry>
+        <entry key="category.1.answer.3"></entry>
+        <entry key="category.1.question.4"></entry>
+        <entry key="category.1.answer.4"></entry>
+        <entry key="category.1.question.5"></entry>
+        <entry key="category.1.answer.5"></entry>
+        <entry key="category.2.name"></entry>
+        <entry key="category.2.question.1"></entry>
+        <entry key="category.2.answer.1"></entry>
+        <entry key="category.2.question.2"></entry>
+        <entry key="category.2.answer.2"></entry>
+        <entry key="category.2.question.3"></entry>
+        <entry key="category.2.answer.3"></entry>
+        <entry key="category.2.question.4"></entry>
+        <entry key="category.2.answer.4"></entry>
+        <entry key="category.2.question.5"></entry>
+        <entry key="category.2.answer.5"></entry>
+        <entry key="category.3.name"></entry>
+        <entry key="category.3.question.1"></entry>
+        <entry key="category.3.answer.1"></entry>
+        <entry key="category.3.question.2"></entry>
+        <entry key="category.3.answer.2"></entry>
+        <entry key="category.3.question.3"></entry>
+        <entry key="category.3.answer.3"></entry>
+        <entry key="category.3.question.4"></entry>
+        <entry key="category.3.answer.4"></entry>
+        <entry key="category.3.question.5"></entry>
+        <entry key="category.3.answer.5"></entry>
+        <entry key="category.4.name"></entry>
+        <entry key="category.4.question.1"></entry>
+        <entry key="category.4.answer.1"></entry>
+        <entry key="category.4.question.2"></entry>
+        <entry key="category.4.answer.2"></entry>
+        <entry key="category.4.question.3"></entry>
+        <entry key="category.4.answer.3"></entry>
+        <entry key="category.4.question.4"></entry>
+        <entry key="category.4.answer.4"></entry>
+        <entry key="category.4.question.5"></entry>
+        <entry key="category.4.answer.5"></entry>
+    </properties>
