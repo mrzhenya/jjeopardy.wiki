@@ -1,12 +1,13 @@
 Native games are stored in the XML file format and adhere to the following rules:
 
 ## Rules:
-      * A game name must be provided;
-      * Categories:
+
+* A game name must be provided;
+  * Categories:
         - Category name should ideally be 1-2 words;
         - Maximum number of categories - 7;
         - Minimum number of categories - 3;
-      * Questions:
+  * Questions:
         - Maximum number of questions in a category - 7;
         - Minimum number of questions in a category - 3;
         - Every category must have the same number of questions.
